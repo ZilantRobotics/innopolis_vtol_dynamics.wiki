@@ -7,5 +7,5 @@ Here is detailed instructions how to run the simulator for the primary supported
 
 |||
 |-|-|
-| [Cyphal PX4 VTOL Quadplane](Cyphal-PX4-VTOL-Quadplane.md) | <img src="assets/vehicles/vtol_quadplane/3d_sim.png" width="256" alt="drawing"/> |
-| [Cyphal PX4 VTOL Octoplane Coaxial](Cyphal-PX4-VTOL-Octoplane-Coaxial.md) | <img src="assets/vehicles/vtol_octoplane_coaxial/3d_sim.png" width="256" alt="drawing"/> |
+| [Cyphal PX4 VTOL Quadplane](https://github.com/RaccoonlabDev/innopolis_vtol_dynamics/wiki/Cyphal-PX4-VTOL-Quadplane) | <img src="assets/vehicles/vtol_quadplane/3d_sim.png" width="256" alt="drawing"/> |
+| [Cyphal PX4 VTOL Octoplane Coaxial](https://github.com/RaccoonlabDev/innopolis_vtol_dynamics/wiki/Cyphal-PX4-VTOL-Octoplane-Coaxial) | <img src="assets/vehicles/vtol_octoplane_coaxial/3d_sim.png" width="256" alt="drawing"/> |
