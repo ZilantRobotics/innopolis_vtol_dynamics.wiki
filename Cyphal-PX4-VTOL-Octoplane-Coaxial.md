@@ -1,6 +1,4 @@
-# HITL PX4 Cyphal VTOL Octoplane Coaxial
-
-## 1. Prerequisites
+# 1. Prerequisites
 
 **1.1. Software dependency**
 
@@ -43,7 +41,7 @@ An example of a connection of [CUAV v5+ autopilot](https://docs.px4.io/master/en
 
 It is expected to use CAN1 on the autopilot side.
 
-## 2. Run the docker container
+# 2. Run the docker container
 
 ```bash
 ./scripts/docker.sh cv8 --force
@@ -71,10 +69,10 @@ An example of how the script works (speed x4):
 
 ![](assets/cyphal_vtol_octoplane_coaxial.gif)
 
-## 3. (optionally) Run the 3D-simulator and choose the model
+# 3. Run the 3D-simulator and choose the model (optionally)
 
 <img src="assets/vehicles/vtol_octoplane_coaxial/3d_sim.png" width="600" alt="drawing"/>
 
-## 4. Fly
+# 4. Fly
 
 Control the vehicle with QGC.
