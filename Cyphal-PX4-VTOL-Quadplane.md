@@ -13,7 +13,7 @@ pip install autopilot-tools
 It is expected that you clone the latest version of the repository and updated the submodules.
 
 ```bash
-git clone https://github.com/RaccoonlabDev/innopolis_vtol_dynamics.git --recursive
+git clone https://github.com/ZilantRobotics/innopolis_vtol_dynamics.git --recursive
 ```
 
 If you are not sure that your version is the latest, don't forget to:
@@ -49,7 +49,7 @@ It is expected to use CAN1 on the autopilot side.
 
 > It is expected that QGC will not be running at the time of the configuration. During the configuration the autopilot is restarted several times, and QGC will not allow the script to connect to the autopilot.
 
-The `--force` option runs the `scripts/configure.sh` script that is responsible for autopilot configuration. It upload the latest suitable PX4-Autopilot firmware, makes reset to default and loads parameters described in the following config files located in this repository:
+The `--force` option runs the `scripts/configure.sh` script that is responsible for autopilot configuration. It uploads the latest suitable PX4-Autopilot firmware, makes reset to default and loads parameters described in the following config files located in this repository:
 - configs/px4/v1.14/standard_vtol/airframe.yaml
 - configs/px4/v1.14/standard_vtol/cyphal.yaml
 - configs/px4/cyphal.yaml

@@ -5,7 +5,7 @@
 It is expected that you clone the latest version of the repository and updated the submodules.
 
 ```bash
-git clone https://github.com/RaccoonlabDev/innopolis_vtol_dynamics.git --recursive
+git clone https://github.com/ZilantRobotics/innopolis_vtol_dynamics.git --recursive
 ```
 
 If you are not sure that your version is the latest, don't forget to:
