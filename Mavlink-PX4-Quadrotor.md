@@ -27,16 +27,15 @@ Build the docker image:
 # 2. Run the docker container
 
 ```bash
-./scripts/docker.sh sitl_flight_goggles
+./scripts/docker.sh px4_v1_12_0_mavlink_quadcopter
 ```
 
-> It doesn't need any additional autopilot configuration.
 
 # 3. Run PX4 SITL flight stack
 
 If you have ubuntu-20.04 with installed ROS-melodic and PX4-Autopilot software in used, you can just try to run `roslaunch px4 px4.launch vehicle:=iris`.
 
-Here, it is recommended trying to run PX4 SITL flight stack in Docker.
+Here, it is recommended running the PX4 SITL flight stack in Docker.
 
 > The instruction is based on [gist](https://gist.github.com/PonomarevDA/1a600056a3c01cebae878b642dafe6ea).
 
